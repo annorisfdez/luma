@@ -1,12 +1,6 @@
 'use strict';
 
 (function initSponsorwareProtection() {
-  console.log(
-    '%c🔒 LUMA Botanical Soda — Protected Commercial & Sponsorware Build\n%cTo unlock full editable source code (annoris/luma-pro-source), contribute via Solana: 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm',
-    'background:#c9ff49;color:#111111;padding:8px 14px;font-family:sans-serif;font-weight:700;font-size:12px;letter-spacing:0.06em;border-left:4px solid #ff85b3;',
-    'background:#111111;color:#ffffff;padding:6px 14px;font-family:monospace;font-size:11px;'
-  );
-
   document.addEventListener('contextmenu', (e) => {
     if (e.target && e.target.closest('img, svg, canvas, .can, .hero-stage, .flavors-stage')) {
       e.preventDefault();
