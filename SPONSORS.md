@@ -1,6 +1,5 @@
 # Sponsors & Institutional Patrons (`LUMA Botanical Soda`)
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](#)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-111111?style=for-the-badge)](./LICENSE)
 
 **LUMA — Botanical Soda Web Experience** is crafted with an uncompromising commitment to zero-dependency HTML5/CSS3/Vanilla JS engineering, procedural 106 BPM Web Audio synthesis, and pure-CSS product illustration.
