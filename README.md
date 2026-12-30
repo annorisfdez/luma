@@ -5,27 +5,24 @@
 # LUMA — Botanical Soda Web Experience
 
 **Zero dependencies. Zero build step. Zero audio files.**  
-Pure HTML5, CSS3, and Vanilla JS — featuring a **106 BPM procedural Web Audio soundtrack**, **pure CSS soda can art**, **magnetic kinetic typography**, and **Solana Pay**.
+Pure HTML5, CSS3, and Vanilla JS — featuring a **106 BPM procedural Web Audio soundtrack**, **pure CSS soda can art**, **magnetic kinetic typography**, and ****.
 
 <p align="center">
-  <a href="https://annoris.github.io/luma/"><img src="https://img.shields.io/badge/LIVE_DEMO-annoris.github.io%2Fluma-c9ff49?style=for-the-badge&logo=githubpages&logoColor=111111&labelColor=111111" alt="Live Demo" /></a>
-  <a href="https://github.com/annoris/luma/stargazers"><img src="https://img.shields.io/github/stars/annoris/luma?style=for-the-badge&logo=github&color=ff85b3&labelColor=111111" alt="GitHub Stars" /></a>
-  <a href="SPONSORS.md"><img src="https://img.shields.io/badge/Sponsor-Solana-14F195?style=for-the-badge&logo=solana&logoColor=111111&labelColor=111111" alt="Sponsor via Solana" /></a>
+  <a href="https://annorisfdez.github.io/luma/"><img src="https://img.shields.io/badge/LIVE_DEMO-annorisfdez.github.io%2Fluma-c9ff49?style=for-the-badge&logo=githubpages&logoColor=111111&labelColor=111111" alt="Live Demo" /></a>
+  <a href="https://github.com/annorisfdez/luma/stargazers"><img src="https://img.shields.io/github/stars/annoris/luma?style=for-the-badge&logo=github&color=ff85b3&labelColor=111111" alt="GitHub Stars" /></a>
   <img src="https://img.shields.io/badge/Dependencies-0-c9ff49?style=for-the-badge&labelColor=111111" alt="Zero Dependencies" />
   <img src="https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-ff85b3?style=for-the-badge&labelColor=111111" alt="HTML5 CSS3 Vanilla JS" />
   <img src="https://img.shields.io/badge/Web%20Audio%20API-106%20BPM%20Synth-69d2ff?style=for-the-badge&labelColor=111111" alt="Web Audio API 106 BPM" />
-  <a href="SPONSORS.md"><img src="https://img.shields.io/badge/Solana%20Pay-SOL%20%26%20USDC-9945FF?style=for-the-badge&labelColor=111111" alt="Solana Pay SOL and USDC" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-c9ff49?style=for-the-badge&labelColor=111111" alt="License: Proprietary / All Rights Reserved" /></a>
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/luma/"><strong>🚀 Launch Live Demo</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://annorisfdez.github.io/luma/"><strong>🚀 Launch Live Demo</strong></a> &nbsp;&middot;&nbsp;
   <a href="#visual-tour"><strong>Visual Tour</strong></a> &nbsp;&middot;&nbsp;
   <a href="#brand-assets"><strong>Brand Assets</strong></a> &nbsp;&middot;&nbsp;
   <a href="#features"><strong>Features</strong></a> &nbsp;&middot;&nbsp;
   <a href="#architecture"><strong>Architecture</strong></a> &nbsp;&middot;&nbsp;
   <a href="#quick-start"><strong>Quick Start</strong></a> &nbsp;&middot;&nbsp;
-  <a href="#licensing--solana-pay"><strong>Licensing &amp; Solana Pay</strong></a>
 </p>
 
 </div>
@@ -35,13 +32,12 @@ Pure HTML5, CSS3, and Vanilla JS — featuring a **106 BPM procedural Web Audio 
 ## 🎬 Live 60fps Interactive Walkthrough
 
 <p align="center">
-  <a href="https://annoris.github.io/luma/" target="_blank" rel="noopener noreferrer">
+  <a href="https://annorisfdez.github.io/luma/" target="_blank" rel="noopener noreferrer">
     <img src="./docs/linkedin-screenshots/luma-live-showcase.gif" alt="LUMA Botanical Soda — Live 60fps Interactive Walkthrough" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <sub>👆 Click the walkthrough above to launch the live interactive <a href="https://annoris.github.io/luma/"><strong>LUMA Botanical Soda</strong></a> experience (106 BPM Web Audio synth · 3-flavor CSS soda can · scroll-driven storytelling · Solana Pay).</sub>
 </p>
 
 ---
@@ -50,7 +46,7 @@ Pure HTML5, CSS3, and Vanilla JS — featuring a **106 BPM procedural Web Audio 
 
 Most interactive brand websites ship megabytes of bundled JavaScript, heavy 3D canvases, and licensed MP3 loops just to feel alive. **LUMA Botanical Soda** takes the opposite bet: an editorial, tactile, sun-drenched beverage showcase engineered with **0 npm packages**, **0 bundlers**, and **0 external audio files**.
 
-Every detail — from the magnetic letterforms and tilted pure-CSS 330 ml soda can to the 122-line real-time Web Audio synthesizer and native Solana Pay checkout card — runs straight from static files at 60 fps and degrades gracefully when JavaScript or motion is disabled.
+Every detail — from the magnetic letterforms and tilted pure-CSS 330 ml soda can to the 122-line real-time Web Audio synthesizer card — runs straight from static files at 60 fps and degrades gracefully when JavaScript or motion is disabled.
 
 ---
 
@@ -108,17 +104,6 @@ Explore all six live views of the **LUMA Botanical Soda** experience, captured d
 
 - **Sticky Scroll-Pinned Choreography:** On desktop viewports (`min-width: 801px`), `animations.js` elevates the three `.moment-row` chapters into a scroll-progress timeline (`--story-progress`, `--panel-offset`, `--panel-opacity`, `--panel-rotate`) so each card sweeps cleanly across the viewport.
 - **Three Brand Chapters:** Moves through **`TIME TO PAUSE.`** (lime note), **`MADE TO SHARE.`** (pink note), and **`FREE TO FLOW.`** (blue note), each with opposite-direction parallax notes and progressive fallback to stacked cards on mobile or when `prefers-reduced-motion` is enabled.
-
----
-
-### 5. Say Hello & Solana Payments / Commercial Licensing (`#contacto` & `#licensing`)
-
-<p align="center">
-  <img src="docs/screenshots/05-solana-licensing.png" alt="LUMA Contact Section and Solana Payments / Commercial Licensing Card" width="100%" />
-</p>
-
-- **Interactive Demo CTA:** The `LET’S TALK LUMA` button toggles a live status confirmation (`role="status"`) for instant interactive feedback without requiring a backend form server.
-- **Built-In Solana Pay Card (`#licensing`):** Displays the official Solana Mainnet wallet (``), a **one-click `COPY SOLANA ADDRESS`** button (modern Clipboard API + legacy `execCommand` fallback + `aria-live="polite"` feedback), and a direct **`PAY WITH SOLANA WALLET`** button using the `solana:` URI scheme for Phantom, Solflare, Backpack, and Glow.
 
 ---
 
@@ -189,20 +174,20 @@ flowchart LR
 ```text
 luma/
 ├── index.html                        # Semantic HTML5 entry point, OpenGraph meta, & all 5 sections
-├── package.json                      # Zero dependencies; Node >=18 scripts (start, check) & Solana funding
+├── package.json # Zero dependencies; Node >=18 scripts (start, check) & funding
 ├── LICENSE                           # Proprietary / All Rights Reserved (Copyright (c) 2026 LUMA Studio)
-├── SPONSORS.md                       # Hall of Patrons & Solana sponsorship guide
+├── SPONSORS.md # Hall of Patrons & sponsorship guide
 ├── CONTRIBUTING.md                   # Contribution workflow & standards
 ├── CODE_OF_CONDUCT.md                # Community Code of Conduct
 ├── assets/
 │   ├── css/
-│   │   ├── styles.css                # Core layout, paper textures, pure-CSS soda cans, & Solana card
+│ │ ├── styles.css # Core layout, paper textures, pure-CSS soda cans, & card
 │   │   ├── animations.css            # Kinetic type, bubbles, marquee, parallax, & story choreography
 │   │   └── accessibility.css         # Focus rings, skip link, high-contrast, & reduced-motion rules
 │   ├── js/
 │   │   ├── animations.js             # Scroll reveal, magnetic hero letters, story timeline, & menu trap
 │   │   ├── soundtrack.js             # 122-line procedural 106 BPM Web Audio API synthesizer
-│   │   └── app.js                    # Audio toggle, flavor label sync, demo CTA, & Solana clipboard copy
+│ │ └── app.js # Audio toggle, flavor label sync, demo CTA, & clipboard copy
 │   └── images/
 │       ├── og-preview.svg            # 1200x630 OpenGraph / Twitter preview banner
 │       ├── favicon.svg               # Scalable SVG brand favicon
@@ -219,7 +204,7 @@ luma/
 │       ├── 02-spirit.png             # Desktop Spirit & Marquee capture
 │       ├── 03-flavors.png            # Desktop Interactive Flavors capture
 │       ├── 04-moments.png            # Desktop Scroll Storytelling capture
-│       ├── 05-solana-licensing.png   # Desktop Contact & Solana Pay card capture
+│ ├── 05--licensing.png # Desktop Contact & card capture
 │       └── 06-mobile.png             # Mobile 390x844 @2x responsive capture
 └── .github/
     ├── FUNDING.yml                   # GitHub Sponsor button configuration
@@ -237,7 +222,7 @@ luma/
 
 > [!IMPORTANT]
 > **Proprietary Source Code — All Rights Reserved:**
-> - **Live Flagship Showcase:** Anyone can experience the live 60fps production site & 106 BPM Web Audio synthesizer at **[https://annoris.github.io/luma/](https://annoris.github.io/luma/)** and inspect all 6 high-resolution section screenshots (`docs/screenshots/`) and 5 bespoke SVG illustrations (`assets/images/`) right here in this public showcase repository.
+> - **Live Flagship Showcase:** Anyone can experience the live 60fps production site & 106 BPM Web Audio synthesizer at **[https://annorisfdez.github.io/luma/](https://annorisfdez.github.io/luma/)** and inspect all 6 high-resolution section screenshots (`docs/screenshots/`) and 5 bespoke SVG illustrations (`assets/images/`) right here in this public showcase repository.
 > - **Proprietary Source Code:** The underlying application source code (`index.html`, `assets/js/`, `assets/css/`, and `scripts/`) is proprietary software (`All Rights Reserved`). Commercial licensing and private deployment access are available exclusively through a direct written agreement with the author. See [`LICENSE`](./LICENSE) for full terms.
 
 ### Prerequisites
@@ -260,42 +245,6 @@ npm run check
 ```
 
 Verifies that all HTML IDs are unique, every local `src`/`href` asset and internal `#anchor` resolves, and every JavaScript file passes `node --check`.
-
----
-
-<a id="licensing--solana-pay"></a>
-## Licensing & Solana Payments
-
-### Proprietary License — All Rights Reserved
-This project is distributed under the [**Proprietary / All Rights Reserved License**](LICENSE) (`Copyright (c) 2026 LUMA Studio`). Commercial use and source code licensing are available exclusively through a direct written agreement with the author. See [**`SPONSORS.md`**](SPONSORS.md) for voluntary sponsorship details.
-
-### Scan to Sponsor with Any Solana Wallet (`SOL`)
-
-<div align="center">
-
-<a href="#">
-</a>
-
-<br />
-
-```text
-
-```
-
-<p>
-  <strong>1-Step Sponsorship:</strong> Scan the QR code above with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet (or copy the Solana address above) to send <strong>SOL</strong> directly.
-</p>
-
-</div>
-
-| Field | Details |
-| :--- | :--- |
-| **Network** | **Solana Mainnet-Beta** (`SOL` & `USDC` SPL) |
-| **Wallet Address** | `` |
-| **Block Explorer** | [View on Solscan](#) |
-| **License** | [Proprietary / All Rights Reserved](LICENSE) |
-
-> **Network Notice:** Send **SOL** or **SPL USDC** strictly on the **Solana Mainnet** network. Do not send assets over Ethereum (ERC-20), Polygon, Arbitrum, Base, or BNB Smart Chain.
 
 ---
 
@@ -329,22 +278,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| **`luma`** *(You are here)* | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| **`luma`** *(You are here)* | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
