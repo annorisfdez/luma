@@ -87,7 +87,7 @@ LUMA ships with:
 It's released under the MIT License — fork it, remix the flavors, study the Web Audio scheduler, or use it as a starter for your next product launch.
 
 If you want to support open-source creative coding directly, the repo also supports Solana Pay:
-`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
+``
 ```
 
 **Tweet 6 (The CTA):**
@@ -119,7 +119,7 @@ What’s inside the repo:
 2. Procedural 106 BPM Soundtrack — No MP3s, no third-party loops, no external requests. 122 lines of Web Audio API synthesize chords, bass, kick, shaker, and a syncopated motif right in the browser.
 3. Kinetic Typography & Scroll-Driven Motion — Collage notes, parallax layers, pull-tab navigation, and full `prefers-reduced-motion` accessibility.
 4. Zero-Dependency Tooling — Includes a lightweight native Node.js dev server and HTML/JS integrity validator (`npm run check`) wired into GitHub Actions.
-5. Open-Source & Web3-Friendly — MIT licensed, with built-in Solana Pay support (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`) for anyone who wants to tip or back independent frontend craft.
+5. Open-Source & Web3-Friendly — MIT licensed, with built-in Solana Pay support (``) for anyone who wants to tip or back independent frontend craft.
 
 You don't always need a heavy framework to build something memorable. Sometimes the browser platform is already the superpower.
 
@@ -217,7 +217,7 @@ I just open-sourced **LUMA Botanical Soda** — a zero-dependency interactive we
 **Live Demo:** [LIVE_DEMO_URL]
 **GitHub (MIT):** [GITHUB_REPO_URL]
 
-Instead of traditional paywalls or ad trackers, the project is 100% MIT open-source and integrates **Solana Pay** directly in `package.json` funding metadata and documentation (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`) as a clean example of frictionless, permissionless creator tips for open-source frontend craft.
+Instead of traditional paywalls or ad trackers, the project is 100% MIT open-source and integrates **Solana Pay** directly in `package.json` funding metadata and documentation (``) as a clean example of frictionless, permissionless creator tips for open-source frontend craft.
 
 Check out the demo (turn sound on for the live synth!) and let me know what you think.
 ```
@@ -250,7 +250,7 @@ A few technical details that might be interesting:
 - **Zero-dependency tooling:** `npm start` runs a tiny native Node.js static server, and `npm run check` validates HTML resource paths, anchor targets, unique IDs, and JS syntax in CI via GitHub Actions.
 - **Accessibility:** Includes `prefers-reduced-motion` handling, skip-to-content links, semantic landmarks, and proper `aria-pressed` / `aria-expanded` states.
 
-It's MIT licensed (with optional Solana Pay support in `package.json` for anyone who wants to tip open-source work: `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`).
+It's MIT licensed (with optional Solana Pay support in `package.json` for anyone who wants to tip open-source work: ``).
 
 I'd love feedback on the Web Audio scheduling approach, CSS architecture, or anything that feels off in your browser!
 ```
@@ -268,7 +268,7 @@ Use this launch-day checklist to concentrate star velocity into a 24–48 hour w
 - [ ] **Upload Social Preview Image (1280×640 PNG):** Export `assets/images/og-preview.svg` to a crisp `1280×640` PNG and upload it under **Settings → General → Social preview** so every X, LinkedIn, Reddit, and Slack link unfurls with bold lime visuals.
 - [ ] **Create Release `v1.0.0`:** Publish a GitHub Release tagged `v1.0.0` with a concise changelog highlighting zero dependencies, the 106 BPM Web Audio synth, CSS can art, MIT license, and Solana Pay funding.
 - [ ] **Pin the Repository:** Pin `luma` to the top of your GitHub profile so every profile visitor sees it immediately.
-- [ ] **Verify Starring CTA & Solana Pay Section in `README.md`:** Ensure the top of `README.md` features a live demo button, a high-contrast visual preview/GIF, a clear "Star this repo" CTA, and the Solana Pay address (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`).
+- [ ] **Verify Starring CTA & Solana Pay Section in `README.md`:** Ensure the top of `README.md` features a live demo button, a high-contrast visual preview/GIF, a clear "Star this repo" CTA, and the Solana Pay address (``).
 
 ### Launch-Day Execution (Maximize Star Velocity)
 - [ ] **Record a 15-Second Hero Video (60fps, with Audio):** Capture the hero reveal → clicking the 3 flavors → toggling `SOUND ON` → scrolling through the scrapbook collage. Native video gets 3–5× more impressions than text-only links on X and LinkedIn.

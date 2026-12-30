@@ -16,7 +16,7 @@ The **LUMA — Botanical Soda Web Experience** team actively maintains and provi
 - **Zero External Dependencies:** Built with 100% native HTML5, CSS3, Vanilla JS, and the browser's built-in Web Audio API (`0` npm dependencies).
 - **Official Solana Treasury Verification:** The sole official Solana (`SOL` / `USDC-SPL`) payment and sponsorship wallet address associated with this project is:
   ```text
-  3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+  
   ```
   Always verify this exact address in [`SPONSORS.md`](../SPONSORS.md) and [`.github/FUNDING.yml`](./FUNDING.yml) before signing any transaction.
 

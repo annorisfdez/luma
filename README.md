@@ -118,7 +118,7 @@ Explore all six live views of the **LUMA Botanical Soda** experience, captured d
 </p>
 
 - **Interactive Demo CTA:** The `LET’S TALK LUMA` button toggles a live status confirmation (`role="status"`) for instant interactive feedback without requiring a backend form server.
-- **Built-In Solana Pay Card (`#licensing`):** Displays the official Solana Mainnet wallet (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`), a **one-click `COPY SOLANA ADDRESS`** button (modern Clipboard API + legacy `execCommand` fallback + `aria-live="polite"` feedback), and a direct **`PAY WITH SOLANA WALLET`** button using the `solana:` URI scheme for Phantom, Solflare, Backpack, and Glow.
+- **Built-In Solana Pay Card (`#licensing`):** Displays the official Solana Mainnet wallet (``), a **one-click `COPY SOLANA ADDRESS`** button (modern Clipboard API + legacy `execCommand` fallback + `aria-live="polite"` feedback), and a direct **`PAY WITH SOLANA WALLET`** button using the `solana:` URI scheme for Phantom, Solflare, Backpack, and Glow.
 
 ---
 
@@ -273,14 +273,13 @@ This project is distributed under the [**Proprietary / All Rights Reserved Licen
 
 <div align="center">
 
-<a href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm">
-  <img src="assets/images/solana-pay-qr.png" alt="Official Receive SOL QR Code — 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" width="320" />
+<a href="#">
 </a>
 
 <br />
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 <p>
@@ -292,8 +291,8 @@ This project is distributed under the [**Proprietary / All Rights Reserved Licen
 | Field | Details |
 | :--- | :--- |
 | **Network** | **Solana Mainnet-Beta** (`SOL` & `USDC` SPL) |
-| **Wallet Address** | `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm` |
-| **Block Explorer** | [View on Solscan](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm) |
+| **Wallet Address** | `` |
+| **Block Explorer** | [View on Solscan](#) |
 | **License** | [Proprietary / All Rights Reserved](LICENSE) |
 
 > **Network Notice:** Send **SOL** or **SPL USDC** strictly on the **Solana Mainnet** network. Do not send assets over Ethereum (ERC-20), Polygon, Arbitrum, Base, or BNB Smart Chain.
