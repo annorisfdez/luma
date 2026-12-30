@@ -59,8 +59,8 @@ document.addEventListener('visibilitychange', () => {
 });
 document.querySelectorAll('.flavor-button').forEach(button=>button.addEventListener('click',()=>{const labels={citrus:'LIME<br>& LEMON',berry:'WILD<br>BERRIES',mint:'MINT<br>& CUCUMBER'};document.getElementById('display-flavor').innerHTML=labels[button.dataset.flavor];}));
 // Copy Solana wallet address with Clipboard API and legacy fallback
-const copySolanaButton = document.getElementById('copy-solana-address');
-const copySolanaStatus = document.getElementById('copy-solana-status');
+const copySolanaButton = null;
+const copySolanaStatus = null;
 if (copySolanaButton && copySolanaStatus) {
  const defaultLabel = copySolanaButton.textContent;
  let resetTimer;
